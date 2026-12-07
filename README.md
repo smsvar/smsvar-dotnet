@@ -9,8 +9,11 @@ Official .NET client for the [SMSVAR](https://smsvar.com) SMS verification API. 
 
 ## Install
 
+Run these in your project folder: the first clones the client next to it, the second adds a project reference.
+
 ```bash
-dotnet add package Smsvar
+git clone --branch v1.0.0 https://github.com/smsvar/smsvar-dotnet ../smsvar-dotnet
+dotnet add reference ../smsvar-dotnet/src/Smsvar/Smsvar.csproj
 ```
 
 ## Quick start
@@ -154,7 +157,7 @@ dotnet pack src/Smsvar -c Release
 
 ## Türkçe
 
-SMSVAR SMS onay API'sinin resmi .NET kütüphanesi. Kurulum `dotnet add package Smsvar`, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
+SMSVAR SMS onay API'sinin resmi .NET kütüphanesi. Kurulum için yukarıdaki Install bölümüne bakın, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
 
 ## License
 
