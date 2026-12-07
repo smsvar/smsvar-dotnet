@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Smsvar</RootNamespace>
+    <AssemblyName>Smsvar</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <PackageId>Smsvar</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>IRODEV LTD</Authors>
+    <Company>IRODEV LTD</Company>
+    <Copyright>© IRODEV LTD</Copyright>
+    <Description>Official .NET client for the SMSVAR SMS verification API: one-time virtual numbers for WhatsApp, Telegram, Google and other apps. No dependencies.</Description>
+    <PackageTags>smsvar;sms;sms-verification;virtual-number;otp;sms-onay;sanal-numara</PackageTags>
+    <PackageProjectUrl>https://smsvar.com/en/sms-verification-api</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/smsvar/smsvar-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
